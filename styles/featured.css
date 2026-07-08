@@ -1,0 +1,30 @@
+.featured-game {
+  padding: 40px 20px 30px;
+  padding-top: 160px;
+  position: relative;
+
+  color: white;
+}
+
+.festured-game-card {
+  background-color: aliceblue;
+  height: 60px;
+  width: 60px;
+}
+
+.featured-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  column-gap: 18px;
+  row-gap: 40px;
+  
+}
+
+.feat-game-card{
+  background-color: red;
+  border-radius: 5px;
+  overflow: hidden;
+  cursor: pointer;
+  transition:box-shadow .2s ease;  
+
+}

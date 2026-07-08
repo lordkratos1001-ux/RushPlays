@@ -1,0 +1,236 @@
+/* ==========================
+   HEADER
+========================== */
+
+.header{
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+}
+
+
+/* ==========================
+   TOP NAVIGATION
+========================== */
+
+.top-navigation{
+  height: 105px;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  padding:0 170px;
+
+  background:#171a21;
+  color:white;
+}
+
+/* ---------- Left ---------- */
+
+.left-section{
+  display:flex;
+  align-items:center;
+  gap:28px;
+}
+
+.rushplays-logo{
+  margin-right:24px;
+}
+
+.rp-icon{
+  height:58px;
+  width:auto;
+  display:block;
+}
+
+.navigation-links{
+  display:flex;
+  align-items:center;
+  gap:18px;
+}
+
+.navigation-links p{
+  margin:0;
+
+  font-size:17px;
+  font-weight:600;
+
+  cursor:pointer;
+
+  transition:color .15s;
+}
+
+.navigation-links p:hover{
+  color:#66c0f4;
+}
+
+/* ---------- Right ---------- */
+
+.right-section{
+  display:flex;
+  align-items:center;
+  gap:14px;
+
+  font-size:12px;
+}
+
+.right-section p{
+  margin:0;
+  cursor:pointer;
+}
+
+.right-section p:hover{
+  color:#66c0f4;
+}
+
+/* ---------- Install Button ---------- */
+
+.install-button{
+
+  display:flex;
+  align-items:center;
+  gap:6px;
+
+  padding:5px 10px;
+
+  border:none;
+
+  background:#5c7e10;
+  color:white;
+
+  font-size:11px;
+  font-family:inherit;
+
+  cursor:pointer;
+
+  transition:background .15s;
+}
+
+.install-button:hover{
+  background:#7ea81d;
+}
+
+.install-button .material-symbols-outlined{
+  font-size:18px;
+}
+
+/* ==========================
+   STORE NAVIGATION
+========================== */
+
+.store-navigation{
+
+  height:46px;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  padding:0 170px;
+
+  color:white;
+
+  background:
+  radial-gradient(
+  107.95% 57.49% at 50% 100%,
+  rgba(24,37,53,.2) 0%,
+  rgba(24,37,53,.52) 5%,
+  rgba(24,37,53,.85) 20%,
+  #182535 60%,
+  #192330 100%);
+}
+
+/* ---------- Left ---------- */
+
+.left-navigation{
+
+  display:flex;
+  align-items:center;
+  gap:30px;
+}
+
+.left-navigation p{
+
+  margin:0;
+
+  font-size:15px;
+  font-weight:500;
+
+  cursor:pointer;
+
+  transition:color .15s;
+}
+
+.left-navigation p:hover{
+  color:#66c0f4;
+}
+
+/* ---------- Right ---------- */
+
+.right-navigation{
+
+  display:flex;
+  align-items:center;
+}
+
+/* ---------- Search ---------- */
+
+.search-bar{
+
+  width:420px;
+  height:34px;
+
+  padding:0 12px;
+
+  border:1px solid rgba(255,255,255,.12);
+  border-right:none;
+
+  outline:none;
+
+  background:rgba(49,76,102,.45);
+
+  color:white;
+
+  font-family:inherit;
+  font-size:15px;
+
+  border-radius:2px 0 0 2px;
+}
+
+.search-bar::placeholder{
+
+  color:#8f98a0;
+  font-style:italic;
+}
+
+.search-button{
+
+  width:40px;
+  height:36px;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  border:none;
+
+  background:#1a9fff;
+
+  border-radius:0 2px 2px 0;
+
+  cursor:pointer;
+
+  transition:background .15s;
+}
+
+.search-button:hover{
+  background:#3cb4ff;
+}
+
+.search-button .material-symbols-outlined{
+  font-size:22px;
+  color:white;
+}
