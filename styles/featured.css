@@ -130,3 +130,15 @@
 .feat-game-card:hover .disc-price {
   color: #66c0f4;
 }
+
+@media (max-width: 871px) {
+  .featured-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 1000px) {
+  .featured-grid {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+}
